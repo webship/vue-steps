@@ -406,6 +406,10 @@ requests of a view and of a form with JavaScript and without, the announcer's te
 keyboard focus goes. The steps were written from that, and are proven on Nuxt 4.7 with Vue 3.5 and Vue Router 5.5, in
 English, with Chromium, with JavaScript and without.
 
+## Sponsor
+
+Webship-js, its step packs, Webship Workspace and its plugins are free and open source. If they help your team, please [sponsor Webship](https://webship.co/sponsor). Sponsorship keeps them working with every new release of the platforms they test.
+
 ## License
 
 MIT (see `LICENSE`).
