@@ -1,6 +1,6 @@
 {
   "name": "@webship-js/vue-steps",
-  "version": "2.0.1",
+  "version": "2.0.2",
   "description": "Cucumber step definitions for Vue apps, Nuxt first, a plugin for webship-js (Playwright and Cucumber): steps that wait for the app to wire the server's page up, follow its views to the end of each navigation, send its forms with JavaScript and without, and wait on its data and its error pages, never on a fixed time.",
   "main": "tests/step-definitions/vue-helpers.js",
   "files": [
